@@ -1,0 +1,101 @@
+Object Oriented Programming Features:-
+---------------------------------------
+
+	1.  class(user Defined DataType)
+		|
+	2.   object(class type variable---Object)
+		|
+	3. encapsulation
+		|
+	4. inheritance 
+		|
+	5. polymorphism
+		|
+	6. abstraction
+
+
+c++ class:-
+-----------
+	1. private 
+	2. protected
+	3. public
+
+Java Class:-
+-------------
+	1. private 
+	2. Java Default Scope(Package level private)
+	3. protected
+	4. public
+	
+Abstraction:-
+--------------
+
+	1. 0 to 100%				2. 100% Abstraction
+	  Abstract class			   interface
+---------------------------------------------------------------------------------------------------------------
+
+interface:-
+-----------
+
+public abstract interface A
+{
+	// 1. Constant Variables--[public static final]
+	int NO1 = 10;// public static final
+	public int NO2 = 10;// static final
+	static int NO3 = 10;// public final
+	final int NO4 = 10;// public static 
+	public static final int NO5 = 10;
+
+	// 2. Member Function
+		1. Abstract Methods [public abstract]
+		2. Non-Abstract Methods [static(Java-8)/default(Java-8)/private(Java-9)] 
+}
+
+
+
+	class			interface		interface		class
+	 |--extends		  |--implements		  |--extends		  |---X(Not Possible in) Java
+	class			class			interface		interface
+
+
+
+		A	B
+		|	|
+		---------
+		    |
+		    C	
+
+
+
+
+
+
+
+
+
+
+
+
+			RbiBank(public abstract int getROI();)
+			  |
+	---------------------------------------------------------
+	|		  |			|		|
+    AxisBank		Bob		    SbiBank          KotakBank
+	|		  |			|		|
+   int getROI()       int getROI()         int getROI()    int getROI()	
+	|		  |			|		|
+       12%                10%                   8%              11%
+ 	
+	RbiBank rbiBank = null;
+
+	rbiBank = new AxisBank();
+	rbiBank.getROI();
+
+
+
+
+
+
+
+
+

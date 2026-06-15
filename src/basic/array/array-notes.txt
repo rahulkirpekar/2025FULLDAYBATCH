@@ -1,0 +1,43 @@
+
+	int a[5];// 5 variables
+
+	Java Primitive Array----object--->variables
+
+
+
+1. Primitive			2. Non-Primitive
+-------------			------------------
+Built-In DataType		User Defined DataType
+				Employee/Product/Student
+
+1. Primitive Array:-
+------------------
+	
+		int a[] = new int[5];
+		int[] a = new int[5];
+		int []a = new int[5];
+		int [] a = new int[5];
+
+		int a[] = null;
+		a = new int[5];
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

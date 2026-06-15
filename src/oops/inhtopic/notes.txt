@@ -1,0 +1,74 @@
+Inheritance:- Code Reusibility
+------------
+
+	===> Inheritance in Java is a fundamental concept of Object-Oriented Programming where one class (child/subclass) acquires 
+the properties (variables) and behaviors (methods) of another class (parent/superclass).
+
+Definition
+---------------
+	===> Inheritance is a mechanism in Java by which one class can reuse the fields and methods of another class 
+		using the extends keyword.
+
+
+	 Person
+	   |	
+	Employee
+
+	Person IS-A Employee// 
+
+	Employee IS-A Person// 100% TRUE
+
+
+	Employee HAS-A Address// 100% TRUE
+
+class Address
+{
+}
+class Employee 
+{
+	Address address= new Address();
+}
+
+
+
+					Type of Relation
+					----------------
+						|	
+			1. IS-A Relation		2. HAS-A Relation
+				|				|
+			Type of Inheritance		    Aggregation	
+			--------------------
+				|
+				|
+		--------------------------------------------->Interface(Abstraction)
+		|						  |
+	     By JavaClass					  | 
+		|					          |
+  -------------------------------------			   -----------------	
+   |		    |		    |			     |		   |
+----------	-------------	-------------		-------------   -------------			
+1. Single 	2. MultiLevel	3. Hierarchical		4. Multiple	5. Hybrid(Multiple--X)
+
+   A(no1)		A(no1)		A(no1)		A(no1)	B(no2)			A(no1)
+   |			|		|		|	|			|
+   B(no2)		B(no2)	   --------------	----------		-----------------
+A obj;// no1		|	   |		|	    |			|		|
+B obj;// no1,no2	C(no3)	   B(no2)       C(no3)	    C(no3)		B(no2)		C(no3)
+ 		A obj;// no1	   A obj;// no1		A obj;// no1		|		|
+ 		B obj;// no1,no2   B obj;// no1,no2	B obj;// no2		-----------------
+ 		C obj;// no1,no2,no3 | C obj;// no1,no3 C obj;// no1,no2,no3		|
+											D(no4)
+
+
+
+
+
+
+
+
+
+
+
+
+
+	

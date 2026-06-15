@@ -1,0 +1,84 @@
+Polymorphism:- Ability to take more than one form(method).
+--------------
+	amazon
+	  |
+	  --buy
+	     |
+	     --paymentMethod
+			|
+			---OnlineBanking
+			---Wallet
+			---Creditcard
+			---UPI
+			---Cash
+----------------------------------------------------------------------------------------
+			Type of Polymorphism
+			----------------------
+	1. Compiletime 			2. Runtime 
+	-------------------		-------------------
+	===> Static Binding		===> Dynamic Binding
+	===> Ealry Binding		===> Late Binding
+Example:-			Example:-
+---------			---------
+	==> Method Overloadding		==> Method Overridding
+--------------------------------------------------------------------------------------------------------------------
+
+Method Overloadding:-
+-----------------------	
+	
+	amazon
+	  |
+	  --buy
+	     |
+	     --paymentMethod
+			|
+			---OnlineBanking
+			---Wallet
+			---Creditcard
+			---UPI
+			---Cash
+
+--------------------------------------------------------------------------------------------------------------------
+==> Method Overridding :-
+---------------------------
+
+				Person(getBehave()---Human)
+				  |
+	-------------------------------------------------------------------------
+	|			  |			|			|
+      School		         Org		    PublicPlace		       Home	
+ 	|			  |			|			|
+     getBehave()              getBehave()            getBehave()             getBehave()---Method Overridding
+ 	|			  |			|			|
+     Student			Employee	     Citizen		      Child	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

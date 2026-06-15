@@ -1,0 +1,62 @@
+Array Limitations:-
+---------------------
+
+	int a[] = new int[5];
+
+1. TYPE
+2. SIZE	
+
+
+
+
+Collection :- To overcome Array Limitations.
+---------------
+			Hierarchy of Collection (java.util.*)
+			-------------------------------------
+
+				Iterable(I)------------------------------------------------------
+				   |								|		
+				Collection(I)							|
+				   |								|
+				   |Data-value							|
+				   |								|
+	---------------------------------------------------------				|
+	|			   |				|				|
+      List(I)			Set(I)			     Queue(I)			      Map(I)(Key,Value)	
+	|			   |				|				|
+AbstractList(AC)	    AbstractSet(AC)		AbstractQueue(AC)		 AbstractMap(AC)(Key,Value)		
+	|			   |				|				|
+--ArrayList(C)		--HashSet(C)			--PriorityQueue(C)		--HashMap(C)
+--LinkedList(C)		--LinkedHashSet(C)						--LinkedHashMap(C)
+--Vector(C)		--TreeSet(C)							--TreeMap(C)
+
+
+			
+List(I) Features:-
+-----------------
+	--> Maintain Insertion order
+	--> Allow to store duplicate values
+	--> randomely value access(index based)
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

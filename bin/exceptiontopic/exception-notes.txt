@@ -1,0 +1,262 @@
+Exception - Abnormal Scenario. --- JVM--code crashed
+------------
+
+1. ArithmeticException:-
+------------------------
+
+	10 / 0;
+
+2. ArrayIndexOutOfBoundException:-
+-----------------------------------
+
+	int a[] = new int[5];// a[0],a[1],a[2],a[3],a[4]
+
+	a[5] = 10;
+
+
+3. StringIndexOutOfBoundException:-
+----------------------------------------
+		
+	String value = "royal";
+	SOP(value.charAt(value.length()));
+
+
+4. NullPointerException:-
+----------------------------
+
+	String value = null;
+
+	SOP(value.length());
+
+
+5. NumberFormatException:-
+--------------------------
+
+	String value = "abc";
+	
+	SOP(value+100);// 123100
+
+	int no = Integer.parseInt(value);// NumberFormateException
+
+	SOP(no+123);// 223
+
+6. ClassCastException:-
+-------------------------
+
+			A
+			|
+		-----------------
+		|		|
+		B		C
+
+	A objA = new C();
+
+	B objB = (B)objA;// ClassCastException
+		
+---------------------------------------------------------------------------------------------------------------
+				Type of Exception
+				-------------------
+	1. Checked Exception			2. UnChecked Exception
+	----------------------			----------------------
+	CompileTime--Compiler			Runtime---JVM
+
+---------------------------------------------------------------------------------------------------------------
+				Hierarchy of Exception
+				------------------------
+
+					Throwable(C)
+					    |
+					 Exception(C)
+					    |
+					    |
+					    |
+			-----------------------------------------
+			|--Checked Exception			|--UnChecked Exception
+		--SQLException				   RuntimeException(C)		
+		--FileNOtFoundException				|
+		--ClassNOtFoundException		--ArithmeticException		
+							--ArrayIndexOutOfBoundException
+							--StringIndexOutOfBoundException
+							--NullPointerException
+							--NumberFormatException
+							--ClassCastException
+							
+
+
+Exception Handling :-		try catch finally
+------------------------				
+						
+
+
+
+
+
+
+
+
+
+
+
+finally Block:-
+------------------
+
+	try
+	{
+
+	}
+	catch()
+	{
+	}
+	finally
+	{
+
+	}
+------------------------
+	try
+	{
+
+	}
+	catch()
+	{
+	}catch()
+	{
+	}
+	finally
+	{
+
+	}
+------------------------
+	try
+	{
+
+	}
+	finally
+	{
+
+	}
+
+
+
+
+
+
+
+1.checked Exception:-
+---------------------------
+
+public class InvalidAgeException extends Exception
+{
+	public InvalidAgeException(String msg)
+	{
+		super(msg);
+	} 
+}	
+
+2.Unchecked Exception:-
+---------------------------
+
+public class InvalidAgeException extends RuntimeException
+{
+	public InvalidAgeException(String msg)
+	{
+		super(msg);
+	}
+}	
+
+
+
+
+
+
+1. try with multiple catch block
+
+2. Nested try..catch
+
+
+3. finally Block
+
+4. throw
+
+5. throws
+
+6. custom exception
+
+7. method overridding with exception
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rules of Exception Handling with Method Overriding
+======================================================
+
+There are many rules if we talk about method overriding with exception handling.
+
+Some of the rules are listed below:
+
+1. If the superclass method does not declare an exception
+=========================================================
+	===>subclass overridden method cannot declare the checked exception 
+	but it can declare unchecked exception.
+
+
+2. If the superclass method declares an exception
+=========================================================
+	===>subclass overridden method can declare same, 
+	
+	===>subclass exception or 
+	
+	===>no exception but 
+	
+	===>cannot declare parent exception.
+
+
+
+
+
+
+
+
+
+	

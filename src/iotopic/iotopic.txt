@@ -1,0 +1,62 @@
+IO (InputStream / OutputStream / ErrorStream) :- 
+----------------------------------------------
+
+	Error Display:-
+	--------------
+		System.err.println("Error msg");
+
+
+		System.out.println("Hello World");	
+
+				    OutputStream
+					write
+		JavaProgram------------------------------->Console/File/Socket
+
+
+		Scanner sc= new Scanner(System.in);
+
+				     InputStream
+					read
+		JavaProgram<--------------------------------Console/File/Socket
+-------------------------------------------------------------------------------------------------------------------------------
+Data Type:-
+---------------
+	1. String Data 			2. Object type data(Student,Product,Employee)
+	-------------------		-------------------------------------------------
+
+Ways to write data into File:-
+------------------------------
+
+	1. Byte orientedway:-
+	---------------------
+		1.String Data
+		2.Object type 
+		
+
+	2. Charater orientedway:-
+	-------------------------
+		1.String Data
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

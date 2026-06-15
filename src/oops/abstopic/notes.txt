@@ -1,0 +1,53 @@
+Abstraction:- To increase Security of Application
+--------------
+
+			Type of Abstraction
+			-------------------
+----------------			--------------------
+1. 0 to 100%				2. 100% Abstraction
+----------------			--------------------
+==> Abstract class			==> Interface(Pure Abstraction) 
+		
+----------------------------------------------------------------------------------------------------
+
+==> Abstract class(0% to 100%):-
+----------------------------------
+
+abstract class A
+{
+	1. Data members
+	2. Constructors
+	3. Member Functions
+		1. Abstract Function
+
+		abstract void test1();
+
+		2. Non-Abstract Function
+		void test2()
+		{
+
+		}
+}	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

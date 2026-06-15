@@ -1,0 +1,87 @@
+
+			Modifiers
+			   |
+	---------------------------------------------
+	|					|
+1. Access-Modifiers			2. Non-Access Modifiers	
+-------------------			-------------------------
+					
+1. private--within class				1. static--	
+2. (default scope)--within 				2. final--polymorphism
+	package(folder)-package level private		3. abstract--abstraction
+3. protected-within package(folder) + 			4. transient---io
+	Outside Package(IS-A Relation)			5. synchronized--multi threadding
+4. public-can access everywhere				6. volatile
+--------------------------------------------------------------------------------------------------							
+
+static Non-Access modifiers:-
+---------------------------------
+	1.class---[static Member Innerclass]
+
+
+Outer class
+class A
+{
+	// Member Innerclass--Nested Innerclass
+	static class B
+	{
+
+	}
+}
+--------------------------------------------------------------
+	2.dm's--YES	
+	3.mf's--YES	
+	4.local variables--X
+
+
+
+
+Student Management Application--DPS
+------------------------------
+
+public class Student
+{
+	int rno,std;
+	double marks;
+	String name;
+	static String schoolName;// Class Level Variable--Per Class ONE COPY
+}
+
+Student
+	5000 Student * 116 = 5,80,000 Bytes
+	5000 Student *  66 = 3,30,000 Bytes [saving 2,50,000 Bytes]
+
+
+		Student class
+|-----------------------------------------------|
+s1(66 Byte)	 s2(66 Byte)	  s3(66 Byte)
+-------------------------------------------------
+rno(4)		|rno(4)		|rno(4)		|--Per Object Memory Allocation
+name(50)	|name(50)	|name(50)	|--Per Object Memory Allocation	
+std(4)		|std(4)		|std(4)		|--Per Object Memory Allocation
+marks(8)	|marks(8)	|marks(8)	|--Per Object Memory Allocation
+--------------------------------------------------
+		schoolName(50)			|--Per CLASS ONE COPY Allocation
+-------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

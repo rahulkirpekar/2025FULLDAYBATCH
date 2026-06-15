@@ -1,0 +1,36 @@
+String(Immutable way - String Constant Pool):-
+----------------------------------------------
+	String name1 = "royal";
+	String name2 = "royal";
+	String name3 = "technosoft";
+	String name4 = name1.concat(name3);
+	String name5 = name1;
+
+Object Equality:-
+-----------------
+
+	1. referenceBased(==)				2. values Based(equals)
+	--------------------				------------------------
+	SOP(name1==name2);// true			SOP(name1.equals(name2));// true
+	SOP(name1==name3);// false			SOP(name1.equals(name3));// false
+	SOP(name1==name4);// false			SOP(name1.equals(name4));// false
+	SOP(name1==name5);// true			SOP(name1.equals(name5));// true 
+	SOP(name2==name3);// false			SOP(name2.equals(name3));// false
+	SOP(name2==name4);// false			SOP(name2.equals(name4));// false	
+	SOP(name2==name5);// true			SOP(name2.equals(name5));// true
+	SOP(name3==name4);// false			SOP(name3.equals(name4));// false
+	SOP(name3==name5);// false			SOP(name3.equals(name5));// false
+	SOP(name4==name5);// false			SOP(name4.equals(name5));// false
+
+
+
+
+
+
+
+
+
+
+
+	
+	
