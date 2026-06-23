@@ -45,6 +45,38 @@ List(I) Features:-
 
 
 
+	1. standard for loop
+	2. for each loop / Enhanced / Advanced for loop
+	3. By iterator way
+	4. By ListIterator way
+	5. By stream API(Java-8)
+
+
+
+
+
+
+    Primitive		Wrapper
+    DataType		class	
+	 |		  |
+	boolean-------->Boolean
+
+	byte----------->Byte
+	
+	char----------->Character
+
+	short---------->Short
+
+	int------------>Integer
+
+	long----------->Long
+
+	float---------->Float
+
+	Double--------->Double
+	
+
+
 
 
 

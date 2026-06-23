@@ -1,0 +1,13 @@
+Sorting Techniques:-
+-------------------------
+
+1. Comparable(I):-
+-------------------
+	
+	compareTo(Object obj)	
+	
+
+2. Comparator(I):-
+--------------------
+
+	compare(Object obj1,Object obj2)	

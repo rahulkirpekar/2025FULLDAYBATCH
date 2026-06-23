@@ -9,9 +9,9 @@ public class TestApp1
 		// Dynamic Array
 		ArrayList list = new ArrayList();
 
-		list.add(43f);//0  float--->Float (Auto-Boxing) (primitive(int) ===> Object(Ineteger))
-		list.add(54.432);//1
-		list.add(true);//2
+		list.add(43f);//0      float--->Float (Auto-Boxing) (primitive(int) ===> Object(Ineteger))
+		list.add(54.432);//1 
+		list.add(true);//2<==itr
 		list.add('R');//3
 		list.add("Royal");//4
 		list.add(21);//5
@@ -27,20 +27,101 @@ public class TestApp1
 		System.out.println("list.size() : " + list.size());
 //		System.out.println("list.get(0) : " + list.get(0));
 
-		//1. standard for loop
-		for(int i = 0 ; i < list.size() ; i++) 
+
+		list.stream().forEach(System.out::println);
+		
+/*	
+--------------------------------------------------------------
+						
+		// 4. By ListIterator Way--Traditional Way
+		//------------------------------------
+
+		ListIterator itr = list.listIterator();
+		
+		while(itr.hasNext()) 
 		{
-			Object obj = list.get(i);
+			Object obj = itr.next();
 			
 			if(obj instanceof Student) 
 			{
 				Student s= (Student)obj;
 				System.out.println(s.getRno()+" " + s.getName()+" " + s.getStd()+" " + s.getMarks());
-			}else 
+			}
+			else 
 			{
 				System.out.println(obj);// UnBoxing(object ===> primitive)
 			}
 		}
+		System.out.println("------------------------------------------------------");
+		
+		while(itr.hasPrevious()) 
+		{
+			Object obj = itr.previous();
+			
+			if(obj instanceof Student) 
+			{
+				Student s= (Student)obj;
+				System.out.println(s.getRno()+" " + s.getName()+" " + s.getStd()+" " + s.getMarks());
+			}
+			else 
+			{
+				System.out.println(obj);// UnBoxing(object ===> primitive)
+			}
+		}
+
+		// 3. By Iterator Way--Traditional Way
+		//------------------------------------
+		Iterator itr  =  list.iterator();
+		
+		while(itr.hasNext())
+		{
+			Object obj = itr.next();
+			
+			if(obj instanceof Student) 
+			{
+				Student s= (Student)obj;
+				System.out.println(s.getRno()+" " + s.getName()+" " + s.getStd()+" " + s.getMarks());
+			}
+			else 
+			{
+				System.out.println(obj);// UnBoxing(object ===> primitive)
+			}
+		}
+ 	
+--------------------------------------------------------------
+		// 2. Advanced For Loop / Enhanced For Loop / ForEach loop
+		for(Object obj : list) 
+		{
+			if(obj instanceof Student) 
+			{
+				Student s= (Student)obj;
+				System.out.println(s.getRno()+" " + s.getName()+" " + s.getStd()+" " + s.getMarks());
+			}
+			else 
+			{
+				System.out.println(obj);// UnBoxing(object ===> primitive)
+			}
+		}
+--------------------------------------------------------------		
+  //1. standard for loop
+	for(int i = 0 ; i < list.size() ; i++) 
+	{
+		Object obj = list.get(i);
+		
+		if(obj instanceof Student) 
+		{
+			Student s= (Student)obj;
+			System.out.println(s.getRno()+" " + s.getName()+" " + s.getStd()+" " + s.getMarks());
+		}else 
+		{
+			System.out.println(obj);// UnBoxing(object ===> primitive)
+		}
+	}	
+ */
+		
+		
+		
+		
 	}
 }
 
