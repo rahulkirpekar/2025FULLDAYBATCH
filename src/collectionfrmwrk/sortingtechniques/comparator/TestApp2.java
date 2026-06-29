@@ -69,8 +69,6 @@ public class TestApp2
 			
 			System.out.println(s.getRno()+" " + s.getName()+" " + s.getStd()+" " + s.getMarks());
 		}
-		
-		
-		
+	
 	}
 }
